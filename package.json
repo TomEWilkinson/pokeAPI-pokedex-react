@@ -21,7 +21,7 @@
     "cross-fetch": "^3.0.4",
     "expect": "^24.9.0",
     "fetch-mock": "^7.3.9",
-    "jquery": "^3.4.1",
+    "jquery": "^3.5.0",
     "popper": "^1.0.1",
     "react": "16.9.0",
     "react-bootstrap-typeahead": "^3.4.7",
